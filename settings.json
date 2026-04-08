@@ -1,0 +1,55 @@
+{
+  "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
+  "editor.fontFamily": "Maple Mono NF CN, monospace",
+  "editor.lineHeight": 1.8,
+  "editor.fontSize": 16,
+  "editor.fontLigatures": true,
+  "editor.letterSpacing": 0.5,
+  "editor.minimap.size": "fit",
+  "editor.minimap.renderCharacters": false,
+  "editor.minimap.enabled": false,
+  "editor.lineNumbers": "on",
+  "editor.tabSize": 2,
+  "editor.renderWhitespace": "none",
+  "editor.renderLineHighlight": "none",
+  "custom-ui-style.stylesheet": {
+    ".part.sidebar": {
+      "font-family": "JetBrainsMono Nerd Font Mono"
+    },
+    ".part.sidebar .title-label h2": {
+      "font-family": "JetBrainsMono Nerd Font Mono"
+    },
+    ".tab": {
+      "font-family": "JetBrainsMono Nerd Font Mono"
+    },
+    ".part.statusbar": {
+      "font-family": "JetBrainsMono Nerd Font Mono"
+    },
+    ".command-center": {
+      "font-family": "JetBrainsMono Nerd Font Mono"
+    },
+    ".command-center-center": {
+      "font-family": "JetBrainsMono Nerd Font Mono"
+    }
+  },
+  "chat.viewSessions.orientation": "stacked",
+  "chat.commandCenter.enabled": false,
+  "workbench.iconTheme": "vs-seti-folder",
+  "workbench.layoutControl.enabled": false,
+  "workbench.editor.editorActionsLocation": "hidden",
+  "workbench.editor.showTabs": "single",
+  "workbench.startupEditor": "none",
+  "workbench.tree.indent": 8,
+  "workbench.tree.renderIndentGuides": "always",
+  "breadcrumbs.enabled": false,
+  "explorer.compactFolders": false,
+  "explorer.decorations.colors": true,
+  "explorer.decorations.badges": false,
+  "window.menuBarVisibility": "toggle",
+  "window.titleBarStyle": "native",
+  "workbench.colorTheme": "Islands Dark",
+  "workbench.sideBar.location": "right",
+  "workbench.navigationControl.enabled": false,
+  "window.commandCenter": false,
+  "window.customTitleBarVisibility": "never"
+}
