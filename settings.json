@@ -32,8 +32,6 @@
       "font-family": "JetBrainsMono Nerd Font Mono"
     }
   },
-  "chat.viewSessions.orientation": "stacked",
-  "chat.commandCenter.enabled": false,
   "workbench.iconTheme": "vs-seti-folder",
   "workbench.layoutControl.enabled": false,
   "workbench.editor.editorActionsLocation": "hidden",

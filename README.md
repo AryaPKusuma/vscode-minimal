@@ -1,5 +1,5 @@
 # Minimal Look VSCode
-A `settings.json` configuration for a cleaner and more minimalist VSCode appearance.
+A configuration for a cleaner and more minimalist VSCode appearance.
 
 ## Preview
 ![Preview](assets/preview.png)
