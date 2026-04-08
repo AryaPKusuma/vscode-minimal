@@ -2,7 +2,7 @@
 A configuration for a cleaner and more minimalist VSCode appearance.
 
 ## Preview
-![Preview](assets/preview.png)
+![Preview](/assets/img.png)
 
 ## Requirements
 - **Extension:** `Custom UI Style` (by subframe7536)
